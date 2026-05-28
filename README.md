@@ -42,7 +42,7 @@ homeassistant/binary_sensor/<device_id>/<entity_id>/state    ← Current state (
 homeassistant/binary_sensor/<base_station_id>_<detector_number>/<entity_id>/config|state
 ```
 
-Example: `homeassistant/binary_sensor/SBS501459B28B_00000001/SBS501459B28B_00000001_smokealarm/state`
+Example: `homeassistant/binary_sensor/SBS50AABBCCDD_00000001/SBS50AABBCCDD_00000001_smokealarm/state`
 
 ### Entities per Detector
 
@@ -79,7 +79,7 @@ Bridge mqtt:broker:XSenseBroker "MQTT Broker (X-Sense)" [host="192.168.37.100", 
 }
 ```
 
-> **Note:** Replace `<DEVICE_ID>` with your actual device ID (e.g. `SBS501459B28B_00000001`).
+> **Note:** Replace `<DEVICE_ID>` with your actual device ID (e.g. `SBS50AABBCCDD_00000001`).
 > The device IDs can be found in the MQTT `config` topics or in the X-Sense app.
 
 If your MQTT bridge is **file-managed**, you can nest the Things directly under your existing bridge.
